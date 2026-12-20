@@ -52,16 +52,16 @@
 51,COP3530,Data Structures,3,FAU,Yes,Fall 2023,A
 52,COP5536 ,Advanced Data Structures,3,UF Grad,Yes,Fall 2025,A-
 53,COP4600,Operating Systems,3,UF,Yes,Spring 2025,B
-54,CIS4301,Database Systems,3,UF,Yes,Spring 2026,A
-55,COP5725,Database Management,3,UF Grad,In Progress,Fall 2026,N/A
-56,COP4533,Algorithm Design,3,UF,Yes,Fall 2025,B+
-57,COT5405,Analysis of Algorithms,3,UF Grad,In Progress,Fall 2026,N/A
-58,COP5556,Programming Languages,3,UF Grad,Yes,Spring 2026,A
-59,COP3813,Internet Computing,3,FAU,Yes,Fall 2023,A
-60,CEN3031,Software Engineering,3,UF,Yes,Spring 2025,A
-61,CIS4914,Senior Project,3,UF,Yes,Spring 2026,A
-62,CAP5771,Intro to Data Science,3,UF Grad,In Progress,Fall 2026,N/A
-63,,Graduate CS Class,3,UF Grad,No,Spring 2027,N/A
-64,,Graduate CS Class,3,UF Grad,No,Spring 2027,N/A
-65,,Graduate CS Class,3,UF Grad,No,Spring 2027,N/A
-66,,Graduate CS Class,3,UF Grad,No,Spring 2027,N/A
+54,COP5615,Distributed Operating Systems,3,UF Grad,In Progress,Spring 2027,N/A
+55,CIS4301,Database Systems,3,UF,Yes,Spring 2026,A
+56,COP5725,Database Management,3,UF Grad,Yes,Fall 2026,B
+57,COP4533,Algorithm Design,3,UF,Yes,Fall 2025,B+
+58,COT5405,Analysis of Algorithms,3,UF,Yes,Fall 2026,A
+59,COP5556,Programming Languages,3,UF Grad,Yes,Spring 2026,A
+60,COP3813,Internet Computing,3,FAU,Yes,Fall 2023,A
+61,CEN3031,Software Engineering,3,UF,Yes,Spring 2025,A
+62,CIS4914,Senior Project,3,UF,Yes,Spring 2026,A
+63,CAP5771,Intro to Data Science,3,UF Grad,Yes,Fall 2026,A
+64,CIS6930,Optimization Alg for ML,3,UF Grad,In Progress,Spring 2027,N/A
+65,CIS6930,Intro to Immersive Experiences,3,UF Grad,In Progress,Spring 2027,N/A
+66,CAI6307,Natural Language Processing,3,UF Grad,In Progress,Spring 2027,N/A

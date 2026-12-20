@@ -16,14 +16,18 @@ const groups = [
             ["COP5536", "Advanced Data Structures", 3, "UF Grad", "Fall 2025", "A-"],
             ["COP4600", "Operating Systems", 3, "UF", "Spring 2025", "B"],
             ["CIS4301", "Database Systems", 3, "UF", "Spring 2026", "A"],
-            ["COP5725", "Database Management", 3, "UF Grad", "Fall 2026", ""],
+            ["COP5725", "Database Management", 3, "UF Grad", "Fall 2026", "B"],
             ["COP4533", "Algorithm Design", 3, "UF", "Fall 2025", "B+"],
-            ["COT5405", "Analysis of Algorithms", 3, "UF Grad", "Fall 2026", ""],
+            ["COT5405", "Analysis of Algorithms", 3, "UF Grad", "Fall 2026", "A"],
             ["COP5556", "Programming Languages", 3, "UF Grad", "Spring 2026", "A"],
             ["COP3813", "Internet Computing", 3, "FAU", "Fall 2023", "A"],
             ["CEN3031", "Software Engineering", 3, "UF", "Spring 2025", "A"],
             ["CIS4914", "Senior Project", 3, "UF", "Spring 2026", "A"],
-            ["CAP5771", "Intro to Data Science", 3, "UF Grad", "Fall 2026", ""]
+            ["CAP5771", "Intro to Data Science", 3, "UF Grad", "Fall 2026", "A"],
+            ["COP5615", "Distributed Operating Systems", 3, "UF Grad", "Spring 2027", ""],
+            ["CIS6930", "Optimization Alg for ML", 3, "UF Grad", "Spring 2027", ""],
+            ["CIS6930", "Intro to Immersive Experiences", 3, "UF Grad", "Spring 2027", ""],
+            ["CAI6307", "Natural Language Processing", 3, "UF Grad", "Spring 2027", ""]
         ]},
     { title: "Astronomy", id: "astronomy", intro: "Astronomy coursework with documented projects in observation, image construction, machine learning, and time-domain research.", featured: true, courses: [
             ["AST2002", "Intro to Astronomy", 3, "FAU", "Spring 2022", "A"], ["AST3018", "Astronomy 1", 3, "UF", "Spring 2025", "A"], ["AST3019", "Astronomy 2", 3, "UF", "Spring 2025", "A"], ["AST3722C", "Observational Astronomy", 3, "UF", "Spring 2025", "A-"], ["AST2003", "Solar System Astronomy", 3, "UF", "Fall 2025", "A"], ["AST2730", "Astronomy Programming", 4, "UF", "Spring 2026", "A"], ["AST4930", "Astronomy Machine Learning", 3, "UF", "Fall 2025", "A"], ["AST4930", "Time Domain Astronomy", 3, "UF", "Spring 2026", "A"]
@@ -55,7 +59,8 @@ const details = {
     "AST4930|Fall 2025": "I researched solar features and used machine learning to predict their occurrence within the Sun’s 11-year cycle. I analyzed data and built predictive models with Python libraries including Scikit-learn, Astropy, and SunPy.",
     "AST4930|Spring 2026": "I investigated relationships between supernova peak magnitude, post-peak brightness changes, and the metallicity of the progenitor star and host galaxy. I collaborated with a research team on data analysis.",
     "ENC3246|Summer 2025": "I extended my memory manager project through technical writing: an error report about a memory leak, research into possible solutions, and a mock university proposal explaining how I would implement the fix.",
-    "CEN3031|Spring 2025": "I worked on a team to develop a social media platform centered around daily affirmations. Was scrum master and worked with an agile framework."
+    "CEN3031|Spring 2025": "I worked on a team to develop a social media platform centered around daily affirmations. Was scrum master and worked with an agile framework.",
+    "COP5725|Fall 2026": "I managed a database throughout the semester, creating advanced queries, optimizing the selection time with indexes, and implementing an interactive map to display the data."
 };
 
 function escapeHTML(value) { return String(value).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[c])); }
@@ -67,9 +72,9 @@ function badges(c) {
     return `<span class="pill ${school.toLowerCase()}" title="${escapeHTML(c[3])}">${school}</span><span class="pill ${inProgress ? "progress" : "grade " + gradeClass}">${inProgress ? "In progress" : "Grade " + escapeHTML(c[5])}</span>`;
 }
 function metadata(c) {
-    return `<div class="meta"><span>${escapeHTML(c[0])}</span><span aria-hidden="true">·</span><span>${c[2]} ${c[2] === 1 ? "credit" : "credits"}</span><span aria-hidden="true">·</span><span>${escapeHTML(c[4])}</span><span aria-hidden="true">·</span><span>${levelOf(c)}</span>${c[3] === "UF Grad" ? "" : ""}${c[3] === "FAUHS" ? "<span>· FAU High School</span>" : ""}</div>`;
+    return `<div class="meta"><span>${escapeHTML(c[0])}</span><span aria-hidden="true">·</span><span>${c[2]} ${c[2] === 1 ? "credit" : "credits"}</span><span aria-hidden="true">·</span><span>${escapeHTML(c[4])}</span><span aria-hidden="true">·</span><span>${levelOf(c)}</span>${c[3] === "FAUHS" ? "<span>· FAU High School</span>" : ""}</div>`;
 }
-// These are editable examples of typical topics, not verified personal assignments.
+
 const placeholders = {
     EGN1002: "Engineering design, problem-solving, teamwork, and introductory design exercises.",
     COP2220: "C programming with functions, arrays, pointers, memory management, and file input/output.",
@@ -80,13 +85,13 @@ const placeholders = {
     CDA4102: "Processor organization, instruction sets, pipelining, memory hierarchies, and performance analysis.",
     COP3530: "Lists, stacks, queues, trees, hash tables, graphs, sorting, and complexity analysis.",
     CIS4301: "Relational database design, SQL queries, normalization, and database implementation exercises.",
-    COP5725: "Database indexing, query processing, transactions, concurrency control, and recovery.",
+//    COP5725: "Database indexing, query processing, transactions, concurrency control, and recovery.",
     COP4533: "Algorithm design using divide-and-conquer, greedy methods, dynamic programming, and graph algorithms.",
     COT5405: "Algorithm correctness, asymptotic complexity, recurrence relations, and advanced algorithm analysis.",
     COP5556: "Programming language syntax and semantics, type systems, interpreters, and programming paradigms.",
     COP3813: "Web development with HTML, CSS, JavaScript, responsive interfaces, and client/server concepts.",
     CEN3031: "Requirements analysis, software design, version control, testing, and collaborative development.",
-    CAP5771: "Data cleaning, exploratory analysis, visualization, statistical modeling, and introductory machine learning.",
+    CAP5771: "Data cleaning, basic machine learning models, convolutional neural networks.",
     AST2002: "The solar system, stars, galaxies, cosmology, and observational evidence.",
     AST3018: "Astronomical measurement, radiation, physical models, and orbital mechanics.",
     AST3019: "Galaxies, extreme objects, cosmology, and modern astrophysics.",
@@ -155,15 +160,10 @@ function render() {
         if (!courses.length) return "";
         courses.forEach(c => c[5] ? completed++ : inProgress++);
 
-        // Compact rows first, followed by highlighted cards. ENC3246 is therefore last.
         const rows = courses.filter(c => !group.featured && !details[c[0] + "|" + c[4]]);
         const cards = courses.filter(c => group.featured || details[c[0] + "|" + c[4]]);
-        const rowsHTML = rows.length
-            ? `<div class="list">${rows.map(c => courseHTML(c, group)).join("\n")}</div>`
-            : "";
-        const cardsHTML = cards.length
-            ? `<div class="projects-grid"${rows.length ? ' style="margin-top:1rem"' : ""}>${cards.map(c => courseHTML(c, group)).join("\n")}</div>`
-            : "";
+        const rowsHTML = rows.length ? `<div class="list">${rows.map(c => courseHTML(c, group)).join("\n")}</div>` : "";
+        const cardsHTML = cards.length ? `<div class="projects-grid"${rows.length ? ' style="margin-top:1rem"' : ""}>${cards.map(c => courseHTML(c, group)).join("\n")}</div>` : "";
 
         return `
             <section class="section" id="${group.id}">
@@ -197,20 +197,12 @@ const transcriptStatus = document.getElementById("transcript-status");
 if (transcript) {
     if (TRANSCRIPT_URL) {
         transcript.href = TRANSCRIPT_URL;
-
-        if (transcriptStatus) {
-            transcriptStatus.hidden = true;
-        }
+        if (transcriptStatus) transcriptStatus.hidden = true;
     } else {
         transcript.setAttribute("aria-disabled", "true");
-
         transcript.addEventListener("click", event => {
             event.preventDefault();
-
-            if (transcriptStatus) {
-                transcriptStatus.textContent =
-                    "The transcript link has not been added yet.";
-            }
+            if (transcriptStatus) transcriptStatus.textContent = "The transcript link has not been added yet.";
         });
     }
 }
